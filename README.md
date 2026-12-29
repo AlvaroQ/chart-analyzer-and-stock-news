@@ -43,13 +43,13 @@ En cada funcionalidad eliges el proveedor con el selector de la propia página; 
 
 | Capa               | Tecnología           | Versión |
 | ------------------ | -------------------- | ------- |
-| **Framework**      | Next.js (App Router) | 16.0.10 |
-| **Runtime**        | React                | 19.2.1  |
+| **Framework**      | Next.js (App Router) | 16.5.3  |
+| **Runtime**        | React                | 19.3.1  |
 | **Lenguaje**       | TypeScript           | 5.x     |
 | **Estilos**        | Tailwind CSS         | 4.x     |
 | **Componentes UI** | shadcn/ui            | Latest  |
 | **Iconos**         | Lucide React         | Latest  |
-| **Tests**          | Vitest               | 3.x     |
+| **Tests**          | Vitest               | 5.x     |
 
 ### Proveedores de IA
 
@@ -181,7 +181,7 @@ Ver documentación completa: [docs/SECURITY.md](docs/SECURITY.md)
 
 ### Prerrequisitos
 
-- Node.js 18.x o superior
+- Node.js 22.12 o superior
 - npm, yarn, pnpm o bun
 - API key de al menos un proveedor por funcionalidad:
   - [Google AI Studio](https://aistudio.google.com/apikey) (Gemini) o [Anthropic](https://platform.claude.com/settings/keys) (Claude) u [OpenAI](https://platform.openai.com/api-keys) para el análisis técnico
